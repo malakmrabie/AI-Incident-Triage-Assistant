@@ -1,5 +1,5 @@
 # Publish the workflow first: this script uses the Production URL.
-$url = "https://malakmrabie.app.n8n.cloud/webhook/incident-triage"
+$url = "https://YOUR-INSTANCE.app.n8n.cloud/webhook/incident-triage"
 
 function Send-Incident($name, $data) {
     Write-Host "`n=== $name ===" -ForegroundColor Cyan
